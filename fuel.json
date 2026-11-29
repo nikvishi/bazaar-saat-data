@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T09:26Z",
+ "updated": "2026-11-29T09:25Z",
  "source": "Goodreturns city tables (reported prices, not official)",
  "prices": {
   "petrol": {
@@ -21,11 +21,11 @@
    },
    "Gurgaon": {
     "today": 102.77,
-    "yesterday": 102.97
+    "yesterday": 102.77
    },
    "Noida": {
     "today": 101.96,
-    "yesterday": 102.12
+    "yesterday": 101.96
    },
    "Bangalore": {
     "today": 111.68,
@@ -68,8 +68,8 @@
     "yesterday": 117.51
    },
    "Arunachal Pradesh": {
-    "today": 97.7,
-    "yesterday": 97.7
+    "today": 97.96,
+    "yesterday": 97.96
    },
    "Assam": {
     "today": 105.73,
@@ -80,12 +80,12 @@
     "yesterday": 113.37
    },
    "Chhatisgarh": {
-    "today": 109.73,
-    "yesterday": 109.73
+    "today": 108.06,
+    "yesterday": 108.06
    },
    "Dadra and Nagar Haveli and Daman and Diu": {
-    "today": 99.5,
-    "yesterday": 99.5
+    "today": 99.44,
+    "yesterday": 99.44
    },
    "Delhi": {
     "today": 102.12,
@@ -104,8 +104,8 @@
     "yesterday": 103.35
    },
    "Himachal Pradesh": {
-    "today": 103.14,
-    "yesterday": 103.14
+    "today": 103.15,
+    "yesterday": 103.15
    },
    "Jammu & Kashmir": {
     "today": 104.13,
@@ -132,16 +132,16 @@
     "yesterday": 107.5
    },
    "Madhya Pradesh": {
-    "today": 114.57,
-    "yesterday": 114.57
+    "today": 114.36,
+    "yesterday": 114.36
    },
    "Maharashtra": {
     "today": 111.21,
     "yesterday": 111.21
    },
    "Manipur": {
-    "today": 106.9,
-    "yesterday": 106.9
+    "today": 107.32,
+    "yesterday": 107.32
    },
    "Meghalaya": {
     "today": 102.64,
@@ -219,11 +219,11 @@
    },
    "Gurgaon": {
     "today": 95.44,
-    "yesterday": 95.64
+    "yesterday": 95.44
    },
    "Noida": {
     "today": 95.44,
-    "yesterday": 95.56
+    "yesterday": 95.44
    },
    "Bangalore": {
     "today": 99.56,
@@ -254,8 +254,8 @@
     "yesterday": 99.36
    },
    "Thiruvananthapuram": {
-    "today": 104.41,
-    "yesterday": 104.4
+    "today": 104.4,
+    "yesterday": 104.41
    },
    "Andaman & Nicobar": {
     "today": 84.56,
@@ -266,8 +266,8 @@
     "yesterday": 105.2
    },
    "Arunachal Pradesh": {
-    "today": 87.11,
-    "yesterday": 87.11
+    "today": 87.32,
+    "yesterday": 87.32
    },
    "Assam": {
     "today": 97.23,
@@ -278,12 +278,12 @@
     "yesterday": 99.36
    },
    "Chhatisgarh": {
-    "today": 103.0,
-    "yesterday": 103.0
+    "today": 101.32,
+    "yesterday": 101.32
    },
    "Dadra and Nagar Haveli and Daman and Diu": {
-    "today": 95.4,
-    "yesterday": 95.4
+    "today": 95.33,
+    "yesterday": 95.33
    },
    "Delhi": {
     "today": 95.2,
@@ -302,8 +302,8 @@
     "yesterday": 96.01
    },
    "Himachal Pradesh": {
-    "today": 95.27,
-    "yesterday": 95.27
+    "today": 95.28,
+    "yesterday": 95.28
    },
    "Jammu & Kashmir": {
     "today": 92.81,
@@ -318,8 +318,8 @@
     "yesterday": 99.56
    },
    "Kerala": {
-    "today": 104.41,
-    "yesterday": 104.41
+    "today": 104.4,
+    "yesterday": 104.4
    },
    "Ladakh": {
     "today": 94.73,
@@ -330,16 +330,16 @@
     "yesterday": 102.8
    },
    "Madhya Pradesh": {
-    "today": 99.64,
-    "yesterday": 99.64
+    "today": 99.48,
+    "yesterday": 99.48
    },
    "Maharashtra": {
     "today": 97.83,
     "yesterday": 97.83
    },
    "Manipur": {
-    "today": 92.59,
-    "yesterday": 92.59
+    "today": 92.97,
+    "yesterday": 92.97
    },
    "Meghalaya": {
     "today": 94.13,
