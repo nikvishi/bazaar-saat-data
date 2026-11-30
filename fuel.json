@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T09:25Z",
+ "updated": "2026-11-30T10:35Z",
  "source": "Goodreturns city tables (reported prices, not official)",
  "prices": {
   "petrol": {
@@ -20,7 +20,7 @@
     "yesterday": 107.76
    },
    "Gurgaon": {
-    "today": 102.77,
+    "today": 102.97,
     "yesterday": 102.77
    },
    "Noida": {
@@ -62,10 +62,6 @@
    "Andaman & Nicobar": {
     "today": 88.66,
     "yesterday": 88.66
-   },
-   "Andhra Pradesh": {
-    "today": 117.51,
-    "yesterday": 117.51
    },
    "Arunachal Pradesh": {
     "today": 97.96,
@@ -140,7 +136,7 @@
     "yesterday": 111.21
    },
    "Manipur": {
-    "today": 107.32,
+    "today": 106.9,
     "yesterday": 107.32
    },
    "Meghalaya": {
@@ -218,7 +214,7 @@
     "yesterday": 99.55
    },
    "Gurgaon": {
-    "today": 95.44,
+    "today": 95.64,
     "yesterday": 95.44
    },
    "Noida": {
@@ -255,15 +251,11 @@
    },
    "Thiruvananthapuram": {
     "today": 104.4,
-    "yesterday": 104.41
+    "yesterday": 104.4
    },
    "Andaman & Nicobar": {
     "today": 84.56,
     "yesterday": 84.56
-   },
-   "Andhra Pradesh": {
-    "today": 105.2,
-    "yesterday": 105.2
    },
    "Arunachal Pradesh": {
     "today": 87.32,
@@ -338,7 +330,7 @@
     "yesterday": 97.83
    },
    "Manipur": {
-    "today": 92.97,
+    "today": 92.59,
     "yesterday": 92.97
    },
    "Meghalaya": {
