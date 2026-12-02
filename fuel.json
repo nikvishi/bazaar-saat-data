@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:05Z",
+ "updated": "2026-12-02T23:22Z",
  "source": "Goodreturns city tables (reported prices, not official)",
  "prices": {
   "petrol": {
@@ -28,8 +28,8 @@
     "yesterday": 101.96
    },
    "Bangalore": {
-    "today": 110.82,
-    "yesterday": 111.68
+    "today": 111.68,
+    "yesterday": 110.82
    },
    "Bhubaneswar": {
     "today": 108.97,
@@ -62,6 +62,10 @@
    "Andaman & Nicobar": {
     "today": 88.66,
     "yesterday": 88.66
+   },
+   "Andhra Pradesh": {
+    "today": 117.51,
+    "yesterday": 117.51
    },
    "Arunachal Pradesh": {
     "today": 97.96,
@@ -112,7 +116,7 @@
     "yesterday": 106.19
    },
    "Karnataka": {
-    "today": 110.82,
+    "today": 111.68,
     "yesterday": 111.68
    },
    "Kerala": {
@@ -222,8 +226,8 @@
     "yesterday": 95.44
    },
    "Bangalore": {
-    "today": 98.77,
-    "yesterday": 99.56
+    "today": 99.56,
+    "yesterday": 98.77
    },
    "Bhubaneswar": {
     "today": 100.68,
@@ -256,6 +260,10 @@
    "Andaman & Nicobar": {
     "today": 84.56,
     "yesterday": 84.56
+   },
+   "Andhra Pradesh": {
+    "today": 105.2,
+    "yesterday": 105.2
    },
    "Arunachal Pradesh": {
     "today": 87.32,
@@ -306,7 +314,7 @@
     "yesterday": 101.31
    },
    "Karnataka": {
-    "today": 98.77,
+    "today": 99.56,
     "yesterday": 99.56
    },
    "Kerala": {
