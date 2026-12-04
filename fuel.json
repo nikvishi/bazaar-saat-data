@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:22Z",
+ "updated": "2026-12-04T02:32Z",
  "source": "Goodreturns city tables (reported prices, not official)",
  "prices": {
   "petrol": {
@@ -29,7 +29,7 @@
    },
    "Bangalore": {
     "today": 111.68,
-    "yesterday": 110.82
+    "yesterday": 111.68
    },
    "Bhubaneswar": {
     "today": 108.97,
@@ -227,7 +227,7 @@
    },
    "Bangalore": {
     "today": 99.56,
-    "yesterday": 98.77
+    "yesterday": 99.56
    },
    "Bhubaneswar": {
     "today": 100.68,
