@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T09:27Z",
+ "updated": "2026-12-07T10:30Z",
  "source": "Goodreturns city tables (reported prices, not official)",
  "prices": {
   "petrol": {
@@ -17,7 +17,7 @@
    },
    "Chennai": {
     "today": 107.74,
-    "yesterday": 107.76
+    "yesterday": 107.74
    },
    "Gurgaon": {
     "today": 102.97,
@@ -80,8 +80,8 @@
     "yesterday": 113.37
    },
    "Chhatisgarh": {
-    "today": 109.73,
-    "yesterday": 109.73
+    "today": 108.06,
+    "yesterday": 108.06
    },
    "Dadra and Nagar Haveli and Daman and Diu": {
     "today": 99.44,
@@ -278,8 +278,8 @@
     "yesterday": 99.36
    },
    "Chhatisgarh": {
-    "today": 103.0,
-    "yesterday": 103.0
+    "today": 101.32,
+    "yesterday": 101.32
    },
    "Dadra and Nagar Haveli and Daman and Diu": {
     "today": 95.33,
@@ -428,7 +428,7 @@
     "yesterday": 86.98
    },
    "Andhra Pradesh": {
-    "today": 102.8,
+    "today": 104.8,
     "yesterday": 102.8
    },
    "Bihar": {
@@ -436,11 +436,11 @@
     "yesterday": 94.0
    },
    "Chandigarh": {
-    "today": 99.0,
+    "today": 101.0,
     "yesterday": 99.0
    },
    "Dadra and Nagar Haveli and Daman and Diu": {
-    "today": 101.0,
+    "today": 102.0,
     "yesterday": 101.0
    },
    "Delhi": {
@@ -456,11 +456,11 @@
     "yesterday": 104.6
    },
    "Himachal Pradesh": {
-    "today": 102.5,
+    "today": 104.0,
     "yesterday": 102.5
    },
    "Jammu & Kashmir": {
-    "today": 104.9,
+    "today": 105.9,
     "yesterday": 104.9
    },
    "Jharkhand": {
