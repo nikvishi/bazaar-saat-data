@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:30Z",
+ "updated": "2026-12-08T12:21Z",
  "source": "Goodreturns city tables (reported prices, not official)",
  "prices": {
   "petrol": {
@@ -16,7 +16,7 @@
     "yesterday": 111.21
    },
    "Chennai": {
-    "today": 107.74,
+    "today": 107.76,
     "yesterday": 107.74
    },
    "Gurgaon": {
@@ -28,7 +28,7 @@
     "yesterday": 101.96
    },
    "Bangalore": {
-    "today": 111.68,
+    "today": 110.82,
     "yesterday": 111.68
    },
    "Bhubaneswar": {
@@ -62,10 +62,6 @@
    "Andaman & Nicobar": {
     "today": 88.66,
     "yesterday": 88.66
-   },
-   "Andhra Pradesh": {
-    "today": 117.51,
-    "yesterday": 117.51
    },
    "Arunachal Pradesh": {
     "today": 97.96,
@@ -116,7 +112,7 @@
     "yesterday": 106.19
    },
    "Karnataka": {
-    "today": 111.68,
+    "today": 110.82,
     "yesterday": 111.68
    },
    "Kerala": {
@@ -176,7 +172,7 @@
     "yesterday": 110.8
    },
    "Tamil Nadu": {
-    "today": 107.74,
+    "today": 107.76,
     "yesterday": 107.74
    },
    "Telangana": {
@@ -226,7 +222,7 @@
     "yesterday": 95.44
    },
    "Bangalore": {
-    "today": 99.56,
+    "today": 98.77,
     "yesterday": 99.56
    },
    "Bhubaneswar": {
@@ -260,10 +256,6 @@
    "Andaman & Nicobar": {
     "today": 84.56,
     "yesterday": 84.56
-   },
-   "Andhra Pradesh": {
-    "today": 105.2,
-    "yesterday": 105.2
    },
    "Arunachal Pradesh": {
     "today": 87.32,
@@ -314,7 +306,7 @@
     "yesterday": 101.31
    },
    "Karnataka": {
-    "today": 99.56,
+    "today": 98.77,
     "yesterday": 99.56
    },
    "Kerala": {
