@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:21Z",
+ "updated": "2026-12-09T13:37Z",
  "source": "Goodreturns city tables (reported prices, not official)",
  "prices": {
   "petrol": {
@@ -17,7 +17,7 @@
    },
    "Chennai": {
     "today": 107.76,
-    "yesterday": 107.74
+    "yesterday": 107.76
    },
    "Gurgaon": {
     "today": 102.97,
@@ -29,7 +29,7 @@
    },
    "Bangalore": {
     "today": 110.82,
-    "yesterday": 111.68
+    "yesterday": 110.82
    },
    "Bhubaneswar": {
     "today": 108.97,
@@ -113,7 +113,7 @@
    },
    "Karnataka": {
     "today": 110.82,
-    "yesterday": 111.68
+    "yesterday": 110.82
    },
    "Kerala": {
     "today": 115.49,
@@ -173,7 +173,7 @@
    },
    "Tamil Nadu": {
     "today": 107.76,
-    "yesterday": 107.74
+    "yesterday": 107.76
    },
    "Telangana": {
     "today": 116.15,
@@ -223,7 +223,7 @@
    },
    "Bangalore": {
     "today": 98.77,
-    "yesterday": 99.56
+    "yesterday": 98.77
    },
    "Bhubaneswar": {
     "today": 100.68,
@@ -307,7 +307,7 @@
    },
    "Karnataka": {
     "today": 98.77,
-    "yesterday": 99.56
+    "yesterday": 98.77
    },
    "Kerala": {
     "today": 104.4,
