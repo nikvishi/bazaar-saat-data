@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:58Z",
+ "updated": "2026-12-11T17:07Z",
  "source": "Goodreturns city tables (reported prices, not official)",
  "prices": {
   "petrol": {
@@ -29,7 +29,7 @@
    },
    "Bangalore": {
     "today": 111.68,
-    "yesterday": 110.82
+    "yesterday": 111.68
    },
    "Bhubaneswar": {
     "today": 108.97,
@@ -113,14 +113,14 @@
    },
    "Karnataka": {
     "today": 111.68,
-    "yesterday": 110.82
+    "yesterday": 111.68
    },
    "Kerala": {
     "today": 115.49,
     "yesterday": 115.49
    },
    "Ladakh": {
-    "today": 110.01,
+    "today": 109.94,
     "yesterday": 110.01
    },
    "Lakshadweep": {
@@ -223,7 +223,7 @@
    },
    "Bangalore": {
     "today": 99.56,
-    "yesterday": 98.77
+    "yesterday": 99.56
    },
    "Bhubaneswar": {
     "today": 100.68,
@@ -307,14 +307,14 @@
    },
    "Karnataka": {
     "today": 99.56,
-    "yesterday": 98.77
+    "yesterday": 99.56
    },
    "Kerala": {
     "today": 104.4,
     "yesterday": 104.4
    },
    "Ladakh": {
-    "today": 94.73,
+    "today": 94.66,
     "yesterday": 94.73
    },
    "Lakshadweep": {
