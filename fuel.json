@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:00Z",
+ "updated": "2026-12-14T16:21Z",
  "source": "Goodreturns city tables (reported prices, not official)",
  "prices": {
   "petrol": {
@@ -124,8 +124,8 @@
     "yesterday": 115.49
    },
    "Ladakh": {
-    "today": 109.94,
-    "yesterday": 109.94
+    "today": 110.01,
+    "yesterday": 110.01
    },
    "Lakshadweep": {
     "today": 107.5,
@@ -148,8 +148,8 @@
     "yesterday": 102.64
    },
    "Mizoram": {
-    "today": 106.54,
-    "yesterday": 106.54
+    "today": 106.96,
+    "yesterday": 106.96
    },
    "Nagaland": {
     "today": 104.9,
@@ -322,8 +322,8 @@
     "yesterday": 104.4
    },
    "Ladakh": {
-    "today": 94.66,
-    "yesterday": 94.66
+    "today": 94.73,
+    "yesterday": 94.73
    },
    "Lakshadweep": {
     "today": 102.8,
@@ -346,8 +346,8 @@
     "yesterday": 94.13
    },
    "Mizoram": {
-    "today": 95.16,
-    "yesterday": 95.16
+    "today": 95.79,
+    "yesterday": 95.79
    },
    "Nagaland": {
     "today": 96.18,
@@ -411,17 +411,41 @@
     "today": 101.5,
     "yesterday": 99.5
    },
+   "Bangalore": {
+    "today": 99.5,
+    "yesterday": 99.0
+   },
    "Hyderabad": {
     "today": 115.0,
     "yesterday": 115.0
+   },
+   "Bharatpur": {
+    "today": 99.9,
+    "yesterday": 99.0
+   },
+   "Dewas": {
+    "today": 99.0,
+    "yesterday": 99.0
+   },
+   "Firozabad": {
+    "today": 99.9,
+    "yesterday": 99.9
    },
    "Mathura": {
     "today": 106.0,
     "yesterday": 104.0
    },
+   "Meerut": {
+    "today": 97.5,
+    "yesterday": 97.5
+   },
    "Rewari": {
     "today": 93.59,
     "yesterday": 93.59
+   },
+   "Sonipat": {
+    "today": 96.5,
+    "yesterday": 96.0
    },
    "NCR": {
     "today": 86.98,
@@ -468,8 +492,8 @@
     "yesterday": 95.5
    },
    "Karnataka": {
-    "today": 99.0,
-    "yesterday": 98.0
+    "today": 99.5,
+    "yesterday": 99.0
    },
    "Kerala": {
     "today": 99.0,
@@ -512,8 +536,8 @@
     "yesterday": 107.0
    },
    "Uttarakhand": {
-    "today": 99.9,
-    "yesterday": 99.5
+    "today": 101.0,
+    "yesterday": 99.9
    },
    "West Bengal": {
     "today": 103.0,
