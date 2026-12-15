@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:21Z",
+ "updated": "2026-12-15T20:53Z",
  "source": "Goodreturns city tables (reported prices, not official)",
  "prices": {
   "petrol": {
@@ -148,8 +148,8 @@
     "yesterday": 102.64
    },
    "Mizoram": {
-    "today": 106.96,
-    "yesterday": 106.96
+    "today": 106.54,
+    "yesterday": 106.54
    },
    "Nagaland": {
     "today": 104.9,
@@ -346,8 +346,8 @@
     "yesterday": 94.13
    },
    "Mizoram": {
-    "today": 95.79,
-    "yesterday": 95.79
+    "today": 95.16,
+    "yesterday": 95.16
    },
    "Nagaland": {
     "today": 96.18,
