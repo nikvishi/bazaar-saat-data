@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T07:11Z",
+ "updated": "2026-12-19T06:57Z",
  "source": "Goodreturns city tables (reported prices, not official)",
  "prices": {
   "petrol": {
@@ -62,6 +62,10 @@
    "Andaman & Nicobar": {
     "today": 88.66,
     "yesterday": 88.66
+   },
+   "Andhra Pradesh": {
+    "today": 117.51,
+    "yesterday": 117.51
    },
    "Arunachal Pradesh": {
     "today": 97.96,
@@ -256,6 +260,10 @@
    "Andaman & Nicobar": {
     "today": 84.56,
     "yesterday": 84.56
+   },
+   "Andhra Pradesh": {
+    "today": 105.2,
+    "yesterday": 105.2
    },
    "Arunachal Pradesh": {
     "today": 87.32,
