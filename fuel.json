@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T07:45Z",
+ "updated": "2026-12-28T08:50Z",
  "source": "Goodreturns city tables (reported prices, not official)",
  "prices": {
   "petrol": {
@@ -80,8 +80,8 @@
     "yesterday": 113.37
    },
    "Chhatisgarh": {
-    "today": 108.06,
-    "yesterday": 108.06
+    "today": 109.73,
+    "yesterday": 109.73
    },
    "Dadra and Nagar Haveli and Daman and Diu": {
     "today": 99.44,
@@ -278,8 +278,8 @@
     "yesterday": 99.36
    },
    "Chhatisgarh": {
-    "today": 101.32,
-    "yesterday": 101.32
+    "today": 103.0,
+    "yesterday": 103.0
    },
    "Dadra and Nagar Haveli and Daman and Diu": {
     "today": 95.33,
