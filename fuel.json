@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:50Z",
+ "updated": "2026-12-29T08:49Z",
  "source": "Goodreturns city tables (reported prices, not official)",
  "prices": {
   "petrol": {
@@ -63,10 +63,6 @@
     "today": 88.66,
     "yesterday": 88.66
    },
-   "Andhra Pradesh": {
-    "today": 117.51,
-    "yesterday": 117.51
-   },
    "Arunachal Pradesh": {
     "today": 97.96,
     "yesterday": 97.96
@@ -80,7 +76,7 @@
     "yesterday": 113.37
    },
    "Chhatisgarh": {
-    "today": 109.73,
+    "today": 108.06,
     "yesterday": 109.73
    },
    "Dadra and Nagar Haveli and Daman and Diu": {
@@ -261,10 +257,6 @@
     "today": 84.56,
     "yesterday": 84.56
    },
-   "Andhra Pradesh": {
-    "today": 105.2,
-    "yesterday": 105.2
-   },
    "Arunachal Pradesh": {
     "today": 87.32,
     "yesterday": 87.32
@@ -278,7 +270,7 @@
     "yesterday": 99.36
    },
    "Chhatisgarh": {
-    "today": 103.0,
+    "today": 101.32,
     "yesterday": 103.0
    },
    "Dadra and Nagar Haveli and Daman and Diu": {
