@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:38Z",
+ "updated": "2026-12-31T08:35Z",
  "source": "Goodreturns city tables (reported prices, not official)",
  "prices": {
   "petrol": {
@@ -28,7 +28,7 @@
     "yesterday": 101.96
    },
    "Bangalore": {
-    "today": 111.68,
+    "today": 110.82,
     "yesterday": 111.68
    },
    "Bhubaneswar": {
@@ -116,7 +116,7 @@
     "yesterday": 106.19
    },
    "Karnataka": {
-    "today": 111.68,
+    "today": 110.82,
     "yesterday": 111.68
    },
    "Kerala": {
@@ -226,7 +226,7 @@
     "yesterday": 95.44
    },
    "Bangalore": {
-    "today": 99.56,
+    "today": 98.77,
     "yesterday": 99.56
    },
    "Bhubaneswar": {
@@ -314,7 +314,7 @@
     "yesterday": 101.31
    },
    "Karnataka": {
-    "today": 99.56,
+    "today": 98.77,
     "yesterday": 99.56
    },
    "Kerala": {
