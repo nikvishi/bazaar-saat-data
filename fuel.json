@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T08:35Z",
+ "updated": "2027-01-01T08:53Z",
  "source": "Goodreturns city tables (reported prices, not official)",
  "prices": {
   "petrol": {
@@ -12,7 +12,7 @@
     "yesterday": 113.51
    },
    "Mumbai": {
-    "today": 111.21,
+    "today": 111.18,
     "yesterday": 111.21
    },
    "Chennai": {
@@ -28,8 +28,8 @@
     "yesterday": 101.96
    },
    "Bangalore": {
-    "today": 110.82,
-    "yesterday": 111.68
+    "today": 111.68,
+    "yesterday": 110.82
    },
    "Bhubaneswar": {
     "today": 108.97,
@@ -116,8 +116,8 @@
     "yesterday": 106.19
    },
    "Karnataka": {
-    "today": 110.82,
-    "yesterday": 111.68
+    "today": 111.68,
+    "yesterday": 110.82
    },
    "Kerala": {
     "today": 115.49,
@@ -136,7 +136,7 @@
     "yesterday": 114.36
    },
    "Maharashtra": {
-    "today": 111.21,
+    "today": 111.18,
     "yesterday": 111.21
    },
    "Manipur": {
@@ -152,7 +152,7 @@
     "yesterday": 106.54
    },
    "Nagaland": {
-    "today": 104.9,
+    "today": 104.86,
     "yesterday": 104.9
    },
    "Odisha": {
@@ -226,8 +226,8 @@
     "yesterday": 95.44
    },
    "Bangalore": {
-    "today": 98.77,
-    "yesterday": 99.56
+    "today": 99.56,
+    "yesterday": 98.77
    },
    "Bhubaneswar": {
     "today": 100.68,
@@ -314,8 +314,8 @@
     "yesterday": 101.31
    },
    "Karnataka": {
-    "today": 98.77,
-    "yesterday": 99.56
+    "today": 99.56,
+    "yesterday": 98.77
    },
    "Kerala": {
     "today": 104.4,
@@ -350,7 +350,7 @@
     "yesterday": 95.16
    },
    "Nagaland": {
-    "today": 96.18,
+    "today": 96.15,
     "yesterday": 96.18
    },
    "Odisha": {
@@ -409,19 +409,19 @@
    },
    "Chennai": {
     "today": 101.5,
-    "yesterday": 99.5
+    "yesterday": 101.5
    },
    "Bangalore": {
     "today": 99.5,
-    "yesterday": 99.0
+    "yesterday": 99.5
    },
    "Hyderabad": {
-    "today": 115.0,
+    "today": 116.5,
     "yesterday": 115.0
    },
    "Bharatpur": {
     "today": 99.9,
-    "yesterday": 99.0
+    "yesterday": 99.9
    },
    "Dewas": {
     "today": 99.0,
@@ -433,19 +433,19 @@
    },
    "Mathura": {
     "today": 106.0,
-    "yesterday": 104.0
+    "yesterday": 106.0
    },
    "Meerut": {
     "today": 97.5,
     "yesterday": 97.5
    },
    "Rewari": {
-    "today": 94.59,
-    "yesterday": 93.59
+    "today": 95.59,
+    "yesterday": 94.59
    },
    "Sonipat": {
     "today": 96.5,
-    "yesterday": 96.0
+    "yesterday": 96.5
    },
    "NCR": {
     "today": 86.98,
@@ -453,7 +453,7 @@
    },
    "Andhra Pradesh": {
     "today": 104.8,
-    "yesterday": 102.8
+    "yesterday": 104.8
    },
    "Bihar": {
     "today": 94.0,
@@ -485,7 +485,7 @@
    },
    "Jammu & Kashmir": {
     "today": 105.9,
-    "yesterday": 104.9
+    "yesterday": 105.9
    },
    "Jharkhand": {
     "today": 95.5,
@@ -493,7 +493,7 @@
    },
    "Karnataka": {
     "today": 99.5,
-    "yesterday": 99.0
+    "yesterday": 99.5
    },
    "Kerala": {
     "today": 99.0,
@@ -521,26 +521,26 @@
    },
    "Rajasthan": {
     "today": 103.5,
-    "yesterday": 101.5
+    "yesterday": 103.5
    },
    "Tamil Nadu": {
     "today": 101.5,
-    "yesterday": 99.5
+    "yesterday": 101.5
    },
    "Telangana": {
-    "today": 115.0,
+    "today": 116.5,
     "yesterday": 115.0
    },
    "Uttar Pradesh": {
-    "today": 107.0,
+    "today": 111.0,
     "yesterday": 107.0
    },
    "Uttarakhand": {
     "today": 101.0,
-    "yesterday": 99.9
+    "yesterday": 101.0
    },
    "West Bengal": {
-    "today": 103.0,
+    "today": 105.0,
     "yesterday": 103.0
    }
   }
